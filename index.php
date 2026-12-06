@@ -940,7 +940,7 @@ For example if you wish to open the popup after 10 seconds, change the number 50
 						</div>
 					</div>
 				</div>-->
-					 <!--Family Get-Together August 2026 -->
+					 <!--Family Get-Together August 2026 
 				<div class="col-md-4 col-sm-4">
 					<div class="best">
 						<div class="featured-img">
@@ -964,7 +964,7 @@ For example if you wish to open the popup after 10 seconds, change the number 50
 							
 						</div>
 					</div>
-				</div>
+				</div> -->
                 <!--Monsoon Package 10aug2025 -->
 				<!--<div class="col-md-4 col-sm-4">
 					<div class="best">
@@ -991,7 +991,7 @@ For example if you wish to open the popup after 10 seconds, change the number 50
 					</div>
 				</div>-->
 					<!-- Xmas Fun-Fiesta Package -->
-					<!--  
+					 
 					<div class="col-md-4 col-sm-4">
 						<div class="best">
 							<div class="featured-img">
@@ -1000,21 +1000,21 @@ For example if you wish to open the popup after 10 seconds, change the number 50
 									style="height: 240px; width: 399px; alt=" Xmas Fun" />
 								<div class="best-package-module">
 									<h3><a
-											href="https://sales.outpostalibaug.com/livezilla/knowledgebase.php?article=c3afcaf27d5ffec7dd78ae09364bb452">
-											Xmas Fun-Fiesta Package</a></h3>
+											href="https://sales.outpostalibaug.com/livezilla/knowledgebase.php?article=6c9a5d01bd76129e6858834c33a0db64">
+											Xmas26 Package</a></h3>
 
-									<p>Celebrate Xmas Fun-Fiests with Kids & Adults of all ages at Outpost. Package
-										includes Breakfast High Tea & Dinner with special Gala Dinner(24th Night),Live
+									<p>Celebrate Xmas26 Package with Kids & Adults of all ages at Outpost. Package
+										includes Breakfast, High Tea & Dinner with special Gala Dinner(24th Night),Live
 										DJ++</p>
 
 									<div class="bottom">
 
 										<span class="price">
-											<span class="large"> from 22,999/- for 2 nights </span> <span
+											<span class="large"> from 31,999/- for 2 nights* </span> <span
 												class="small"></span> TAXES INCLUDED
 										</span>
 
-										<a href="https://sales.outpostalibaug.com/livezilla/knowledgebase.php?article=9d9d707d6d7fbe4083b648d801f3d597"
+										<a href="https://sales.outpostalibaug.com/livezilla/knowledgebase.php?article=6c9a5d01bd76129e6858834c33a0db64"
 											class="book_now_btn" data-target="#p3">More Details</a>
 
 									</div>
@@ -1022,10 +1022,10 @@ For example if you wish to open the popup after 10 seconds, change the number 50
 
 							</div>
 						</div>
-					</div>-->
+					</div>
 
 
-					<!-- NYE Fun-Fiesta Package 
+					<!-- NYE Fun-Fiesta Package -->
 					<div class="col-md-4 col-sm-4">
 						<div class="best">
 							<div class="featured-img">
@@ -1034,21 +1034,21 @@ For example if you wish to open the popup after 10 seconds, change the number 50
 									style="height: 240px; width: 399px; alt=" NYE Dance" />
 								<div class="best-package-module">
 									<h3><a
-											href="https://sales.outpostalibaug.com/livezilla/knowledgebase.php?article=c3afcaf27d5ffec7dd78ae09364bb452">
-											NYE25 Fun Fiesta Package</a></h3>
+											href="https://sales.outpostalibaug.com/livezilla/knowledgebase.php?article=b2f7f5f72e3c305a3963240e97d6fb42">
+											NYE26 Offer </a></h3>
 
-									<p>Celebrate NYE25 Fun Fiesta with Kids & Adults of all ages at Outpost. Package
+									<p>Celebrate NYE26 with Kids & Adults of all ages at Outpost. Package
 										includes Breakfast, High Tea & Dinner with special Gala Dinner(31st Night),Live
 										DJ, Live Barbecue & much more </p>
 
 									<div class="bottom">
 
 										<span class="price">
-											<span class="large"> from 32,499/- for 2 nights </span> <span
+											<span class="large"> from 32,499/- for 2 nights* </span> <span
 												class="small"></span> TAXES INCLUDED
 										</span>
 
-										<a href="https://sales.outpostalibaug.com/livezilla/knowledgebase.php?article=5d2921ac6f333449e4cc7d6f5fd9939f"
+										<a href="https://sales.outpostalibaug.com/livezilla/knowledgebase.php?article=b2f7f5f72e3c305a3963240e97d6fb42 "
 											class="book_now_btn" data-target="#p3">More Details</a>
 
 									</div>
@@ -1056,7 +1056,7 @@ For example if you wish to open the popup after 10 seconds, change the number 50
 
 							</div>
 						</div>
-					</div>-->
+					</div>
 
 					<!-- Valentine  Package 
 					<div class="col-md-4 col-sm-4">
@@ -1157,7 +1157,7 @@ For example if you wish to open the popup after 10 seconds, change the number 50
 							</div>
 						</div>
 					</div>
-					<!-- Corporate Package -->
+					<!-- Corporate Package 
 					<div class="col-md-4 col-sm-4">
 						<div class="best">
 							<div class="featured-img">
@@ -1185,7 +1185,7 @@ For example if you wish to open the popup after 10 seconds, change the number 50
 
 							</div>
 						</div>
-					</div>
+					</div>-->
 
 				</div>
 
