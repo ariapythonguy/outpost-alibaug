@@ -616,7 +616,7 @@ For example if you wish to open the popup after 10 seconds, change the number 50
             </div>
            <div class="explor_footer">
                 <div class="pull-left">
-                    <h3>Rs 10000 <span>/ Night</span></h3> <!--30Oct2026-->
+                    <h3>Rs 10000 <span>/ Night</span></h3> 
                 </div>
             <div class="pull-right">
                     <a class="book_now_btn" href="#" data-toggle="modal" data-target="#myModal3">View details</a>
@@ -624,7 +624,7 @@ For example if you wish to open the popup after 10 seconds, change the number 50
             </div>
         </div>
     </div>
-</div>
+</div><!--30Oct2026-->
 					<!--<div class="col-md-4 col-sm-4">
 						<div class="explor_item">
 							<a href="" class="room_image">
@@ -645,7 +645,7 @@ For example if you wish to open the popup after 10 seconds, change the number 50
 								</div>
 								<div class="explor_footer">
 									<div class="pull-left">
-										<h3>Rs 10000 <span>/ Night</span></h3> <!--30Oct2026-->
+										<h3>Rs 10000 <span>/ Night</span></h3> 
 									</div>
 									<div class="pull-right">
 										<a class="book_now_btn" href="#" data-toggle="modal"
@@ -654,7 +654,7 @@ For example if you wish to open the popup after 10 seconds, change the number 50
 								</div>
 							</div>
 						</div>
-					</div>
+					</div> --><!--30Oct2026-->
 					
                 <div class="col-md-4 col-sm-4">
                     <div class="explor_item">
