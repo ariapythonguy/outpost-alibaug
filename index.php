@@ -714,28 +714,21 @@ For example if you wish to open the popup after 10 seconds, change the number 50
 </section> -->
 	<!--/END SPECIAL OFFER -->
 	<section class="special">
-		<div class="container clearfix">
-			<div class="special-offer-single">
-
-				<div class="discount">
-					<div class="inner">
-						<h3><span class="large">5%</span>Discount</h3>
-					</div>
-				</div>
-
-				<div class="content">
-					<h3><span>Special RIZZ! Membership Offers 2026 at 9999/- + Taxes </span> Call Reservations
-				</div>
-				</h3>
-				<p> Transfer Free Rooms to Friends ; 
-					<!-- <a href="https://directmail.kalltrip.com/w/i5Ui013X801r6YTHYticAw"> -->
-						Call For More Details </a>
-				</p>
-				<a href="mailto:reservations@outpostalibaug.com" class="book_now_btn">Book Now</a>
-			</div>
-		</div>
-		</div>
-	</section>
+  <div class="container clearfix">
+    <div class="special-offer-single">
+      <div class="discount">
+        <div class="inner">
+          <h3><span class="large">5%</span>Discount</h3>
+        </div>
+      </div>
+      <div class="content">
+        <h3><span>Special RIZZ! Membership Offers 2026 at 9999/- + Taxes </span> Call Reservations</h3>
+        <p>Transfer Free Rooms to Friends ; Call For More Details</p>
+        <a href="mailto:reservations@outpostalibaug.com" class="book_now_btn">Book Now</a>
+      </div>
+    </div>
+  </div>
+</section>
 
 	<!-- =========================
     PACKGAES
