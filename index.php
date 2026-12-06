@@ -1140,7 +1140,7 @@ For example if you wish to open the popup after 10 seconds, change the number 50
 											href="https://sales.outpostalibaug.com/livezilla/knowledgebase.php?article=00e57c91caa7c527617c07908a24df5c">
 											PRIVATE WEDDINGS </a></h3>
 
-									<p>Let Outpost Alibaug arrange a Quick 1 Night/2 Days destination wedding</p>
+									<p>Let Outpost Alibaug arrange a Quick 1 Night/2 Days destination wedding with multi-venue catering, and assistance for event decoration.</p>
 
 									<div class="bottom">
 
