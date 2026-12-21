@@ -199,7 +199,7 @@ For example if you wish to open the popup after 10 seconds, change the number 50
 							</a>
 							<p>Terra is an Outdoor Italian Speciality Restaurant. Our signature cuisine includes fresh
 								handmade pastas, sourdough Pizzas & Italian favourites. See Our <a target="_blank"
-									href="https://outpost-files.s3.ap-south-1.amazonaws.com/outpost-images-email/Outpost-LandingPage-Images/Moka-Images/Terra_Take_Away.pdf">TakeAway
+									href="https://outpost-files.s3.ap-south-1.amazonaws.com/outpost-images-email/Outpost-Website-Images/Terra_By_Sorrentina_Menu_Card.pdf">Restaurant/Take-Away
 									MENU</a> here.<br></p>
 
 						</div>
@@ -561,7 +561,7 @@ For example if you wish to open the popup after 10 seconds, change the number 50
 								</div>
 								<div class="explor_footer">
 									<div class="pull-left">
-										<h3>Rs 7500 <span>/ Night</span></h3>
+										<h3>Rs 8000 <span>/ Night</span></h3> <!--30Oct2026-->
 									</div>
 									<div class="pull-right">
 										<a class="book_now_btn" href="#" data-toggle="modal"
@@ -590,7 +590,7 @@ For example if you wish to open the popup after 10 seconds, change the number 50
 								</div>
 								<div class="explor_footer">
 									<div class="pull-left">
-										<h3>Rs 8000 <span>/ Night</span></h3>
+										<h3>Rs 9000 <span>/ Night</span></h3> <!--30Oct2026-->
 									</div>
 									<div class="pull-right">
 										<a class="book_now_btn" href="#" data-toggle="modal"
@@ -616,7 +616,7 @@ For example if you wish to open the popup after 10 seconds, change the number 50
             </div>
            <div class="explor_footer">
                 <div class="pull-left">
-                    <h3>Rs 9000 <span>/ Night</span></h3>
+                    <h3>Rs 10000 <span>/ Night</span></h3> <!--30Oct2026-->
                 </div>
             <div class="pull-right">
                     <a class="book_now_btn" href="#" data-toggle="modal" data-target="#myModal3">View details</a>
@@ -645,7 +645,7 @@ For example if you wish to open the popup after 10 seconds, change the number 50
 								</div>
 								<div class="explor_footer">
 									<div class="pull-left">
-										<h3>Rs 9000 <span>/ Night</span></h3>
+										<h3>Rs 10000 <span>/ Night</span></h3> <!--30Oct2026-->
 									</div>
 									<div class="pull-right">
 										<a class="book_now_btn" href="#" data-toggle="modal"
@@ -659,12 +659,12 @@ For example if you wish to open the popup after 10 seconds, change the number 50
                 <div class="col-md-4 col-sm-4">
                     <div class="explor_item">
                         <a href="" class="room_image">
-                            <img src="images/hotel-room/4.jpg" alt="">
+                            <img src="https://outpost-files.s3.ap-south-1.amazonaws.com/outpost-images-email/Outpost-Website-Images/Outpost_Prive_King_new.jpeg" alt="">
                         </a>
                          
                         <div class="explor_text">
                             <div class="explor_list">
-                            	<a href=""><h4>King Suite Room</h4></a>
+                            	<a href=""><h4>Prive King Room</h4></a>
                                  
                                 <ul>
                                     <li><a href="#">Large Sized Room With Ensuite Bathroom</a></li>
@@ -673,7 +673,7 @@ For example if you wish to open the popup after 10 seconds, change the number 50
                             </div>
                             <div class="explor_footer">
                                 <div class="pull-left">
-                                    <h3>Rs 15000 <span>/ Night</span></h3>
+                                    <h3>Rs 11000 <span>/ Night</span></h3> <!--30Oct2026-->
                                 </div>
                                 <div class="pull-right">
                                     <a class="book_now_btn" href="#" data-toggle="modal" data-target="#myModal4">View details</a>
@@ -2228,7 +2228,7 @@ For example if you wish to open the popup after 10 seconds, change the number 50
 
 											<div class="mb-20"></div>
 
-											<h4>Details:</h4>
+											Active Details:
 
 											<p>
 												Host of Facilities included ; Our Fun Rangers keep KIDS busy throughout
