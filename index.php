@@ -2235,7 +2235,7 @@ For example if you wish to open the popup after 10 seconds, change the number 50
 												Sunday Extension @5500 per night (Meals & Taxes Extra) 
 												(Offer Subject to Availability)
 											</p>
-
+f
 											<div class="bottom">
 
 												<span class="price">
