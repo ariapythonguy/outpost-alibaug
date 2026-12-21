@@ -659,12 +659,12 @@ For example if you wish to open the popup after 10 seconds, change the number 50
                 <div class="col-md-4 col-sm-4">
                     <div class="explor_item">
                         <a href="" class="room_image">
-                            <img src="images/hotel-room/4.jpg" alt="">
+                            <img src="https://outpost-files.s3.ap-south-1.amazonaws.com/outpost-images-email/Outpost-Website-Images/Outpost_Prive_King_new.jpeg" alt="">
                         </a>
                          
                         <div class="explor_text">
                             <div class="explor_list">
-                            	<a href=""><h4>King Suite Room</h4></a>
+                            	<a href=""><h4>Prive King Room</h4></a>
                                  
                                 <ul>
                                     <li><a href="#">Large Sized Room With Ensuite Bathroom</a></li>
