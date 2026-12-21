@@ -707,9 +707,25 @@ $('#myModal').on('shown.bs.modal', function() {
  	});
 
   	$('#myModal3').on('shown.bs.modal', function() {
-  		//new code 
-    var $for = $(this).find('.slider-for-33');
-    var $nav = $(this).find('.slider-nav-33');
+  		$('.slider-for-33').slick({
+		  	slidesToShow: 1,
+		  	slidesToScroll: 1,
+		  	arrows: false,
+		  	fade: true,
+		  	asNavFor: '.slider-nav-33'
+		});
+
+		$('.slider-nav-33').slick({
+		  	slidesToShow: 3,
+		  	slidesToScroll: 1,
+		  	asNavFor: '.slider-for-33',
+		  	dots: false,
+		  	centerMode: true,
+		  	focusOnSelect: true,
+		  	arrows: true
+		});
+ 	});
+
 
 // new code inserted for Prive king 
    $('#myModal4').on('shown.bs.modal', function() {
@@ -734,49 +750,6 @@ $('#myModal').on('shown.bs.modal', function() {
    
 // - end of new code 
 
-    if (!$for.hasClass('slick-initialized')) {
-    	//new code 
-        $for.slick({
-            slidesToShow: 1,
-            slidesToScroll: 1,
-            arrows: false,
-            fade: true,
-            asNavFor: $nav
-        });
-
-        $nav.slick({
-            slidesToShow: 3,
-            slidesToScroll: 1,
-            asNavFor: $for,
-            dots: false,
-            centerMode: true,
-            focusOnSelect: true,
-            arrows: true
-        });
-    } else {
-        $for.slick('setPosition');
-        $nav.slick('setPosition');
-    }
-});
-	// 	$('.slider-for-33').slick({
-	// 	  	slidesToShow: 1,
-	// 	  	slidesToScroll: 1,
-	// 	  	arrows: false,
-	// 	  	fade: true,
-	// 	  	asNavFor: '.slider-nav-33'
-	// 	});
-
-	// 	$('.slider-nav-33').slick({
-	// 	  	slidesToShow: 3,
-	// 	  	slidesToScroll: 1,
-	// 	  	asNavFor: '.slider-for-33',
-	// 	  	dots: false,
-	// 	  	centerMode: true,
-	// 	  	focusOnSelect: true,
-	// 	  	arrows: true
-	// 	});
- 	// });
-
   	$('#myModal4').on('shown.bs.modal', function() {
 		$('.slider-for-4').slick({
 		  	slidesToShow: 1,
@@ -796,6 +769,7 @@ $('#myModal').on('shown.bs.modal', function() {
 		  	arrows: true
 		});
  	});
+// - end of new code 
 
     $('#myModal-pkg1').on('shown.bs.modal', function() {
 		$('.slider-for-pkg1').slick({
